@@ -1,4 +1,4 @@
-# Hi, I build Roblox games with an AI team 🎮🤖
+# Hi, I build Roblox games 
 
 I make Roblox experiences with **Claude Code** as my co-developer: one published city tycoon so far, plus many prototypes (shooters, horde crawlers, battleground test places, cutscenes). Along the way I wrote down everything that worked. Here it is, free to download.
 
