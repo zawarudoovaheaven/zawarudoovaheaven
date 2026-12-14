@@ -21,4 +21,4 @@ I’ve published a city tycoon and built prototypes for shooters, horde crawlers
 
 In the workflow guides, I label what I’ve tested, what I’ve used but haven’t verified, and what’s still an idea.
 
-<p align="center"><a href="https://www.animeunited.com.br/blog/ultimos-artigos/como-criar-um-site-de-animes-de-sucesso-2/"><img src="https://www.animeunited.com.br/oomtumtu/2018/11/Konata_on_PC.png" width="88" alt="Konata at her computer in Lucky Star"></a></p>
+<p align="center"><a href="https://www.animeunited.com.br/blog/ultimos-artigos/como-criar-um-site-de-animes-de-sucesso-2/"><img src="https://www.animeunited.com.br/oomtumtu/2018/11/Konata_on_PC.png" width="188" alt="Konata at her computer in Lucky Star"></a></p>
