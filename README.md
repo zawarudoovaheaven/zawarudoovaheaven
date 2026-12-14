@@ -1,5 +1,3 @@
-<p align="center"><a href="https://www.animeunited.com.br/blog/ultimos-artigos/como-criar-um-site-de-animes-de-sucesso-2/"><img src="https://www.animeunited.com.br/oomtumtu/2018/11/Konata_on_PC.png" width="540" alt="Konata at her computer in Lucky Star"></a></p>
-
 # Hi, I’m shinn. I build Roblox games.
 
 I share the tools and notes I use to prototype and test games in Roblox Studio.
@@ -22,3 +20,5 @@ I’ve published a city tycoon and built prototypes for shooters, horde crawlers
 - **[Claude Gamedev Vault](https://github.com/zawarudoovaheaven/claude-gamedev-vault):** My notes on VFX, animation, and UI, plus an Obsidian template for keeping project context between Claude Code sessions.
 
 In the workflow guides, I label what I’ve tested, what I’ve used but haven’t verified, and what’s still an idea.
+
+<p align="center"><a href="https://www.animeunited.com.br/blog/ultimos-artigos/como-criar-um-site-de-animes-de-sucesso-2/"><img src="https://www.animeunited.com.br/oomtumtu/2018/11/Konata_on_PC.png" width="540" alt="Konata at her computer in Lucky Star"></a></p>
