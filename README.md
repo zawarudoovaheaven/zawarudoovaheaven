@@ -1,4 +1,4 @@
-![shinn’s late-night dev desk: pixel skyline and moon](./assets/dev-desk.svg)
+<p align="center"><a href="https://www.animeunited.com.br/blog/ultimos-artigos/como-criar-um-site-de-animes-de-sucesso-2/"><img src="https://www.animeunited.com.br/oomtumtu/2018/11/Konata_on_PC.png" width="540" alt="Konata at her computer in Lucky Star"></a></p>
 
 # Hi, I’m shinn. I build Roblox games.
 
