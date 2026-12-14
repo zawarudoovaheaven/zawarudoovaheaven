@@ -18,6 +18,7 @@ I’ve published a city tycoon and built prototypes for shooters, horde crawlers
 - **[Roblox Dev Vault](https://github.com/zawarudoovaheaven/roblox-dev-vault):** An Obsidian reference for Luau, Roblox Studio, networking, and game systems. It’s AI-compiled, so double-check details against the official docs.
 
 - **[Claude Gamedev Vault](https://github.com/zawarudoovaheaven/claude-gamedev-vault):** My notes on VFX, animation, and UI, plus an Obsidian template for keeping project context between Claude Code sessions.
+
   <a href="https://tenor.com/view/konata-konata-izumi-sigh-exhale-lucky-star-gif-10376258353364402230"><img src="https://media1.tenor.com/m/j__f_yH3ADYAAAAC/konata-konata-izumi.gif" height="88" alt="Konata from Lucky Star sighing"></a>
   
 </p>
