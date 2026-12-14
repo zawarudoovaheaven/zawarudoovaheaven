@@ -1,26 +1,20 @@
-# Hi, I build Roblox games 
+# Hi, I’m shinn. I build Roblox games.
 
-One published city tycoon so far, plus many prototypes (shooters, horde crawlers, battleground test places, cutscenes). Along the way I wrote down everything that worked. Here it is, free to download.
+I share the tools and notes I use to prototype and test games in Roblox Studio.
 
-## 🧰 Featured
+<p>
+  <a href="https://tenor.com/view/konata-izumi-konata-lucky-star-keyboard-typing-gif-5099786353984344017"><img src="https://media1.tenor.com/m/RsYUq0ufD9EAAAAd/konata-izumi-konata.gif" height="105" alt="Konata from Lucky Star typing"></a>
+  <a href="https://tenor.com/view/konata-konata-izumi-sigh-exhale-lucky-star-gif-10376258353364402230"><img src="https://media1.tenor.com/m/j__f_yH3ADYAAAAC/konata-konata-izumi.gif" height="105" alt="Konata from Lucky Star sighing"></a>
+</p>
 
-### [Roblox Claude Workflow Skills](https://github.com/zawarudoovaheaven/roblox-claude-workflow-skills)
-**A Claude Code skill bundle that makes Claude work like a small game studio.**
-It plans first and prototypes in Studio-only labs. It runs a swarm of cheap worker agents with **one Opus reviewer** as the final judge, play-tests with AI personas, and reviews in scored rounds aiming for 9/10, with an honest stop rule. Eight guides cover the dev workflow, orchestration, playtesting, reviews, VFX, Blender models, UI and progression. 29 Roblox domain skills are bundled.
-➡️ **Download:** Code → Download ZIP → run `install.ps1` (Windows) or `install.sh` (macOS/Linux).
+## Games
 
-### [Roblox Dev Vault](https://github.com/zawarudoovaheaven/roblox-dev-vault)
-**A 211-note Obsidian knowledge base for Roblox development.** It covers Luau and the compiler, the engine and DataModel, networking and security, UI, frameworks and tooling, game systems, performance, and monetisation and compliance. Notes are cross-linked and come with a link checker. AI-compiled and not fully fact-checked, so confirm details in the official docs.
-➡️ **Download:** Code → Download ZIP → open the folder as a vault in [Obsidian](https://obsidian.md).
+I’ve published a city tycoon and built prototypes for shooters, horde crawlers, and battleground games. I’ve also experimented with cutscenes.
 
-### [Claude Gamedev Vault](https://github.com/zawarudoovaheaven/claude-gamedev-vault)
-**My Claude memory vault, cleaned up for the public.** It has technique notes and recipes for VFX, animation, rigging and UI, workflow notes on agent critic loops, and a ready template for giving Claude Code long-term memory through Obsidian ("read Home at session start, open notes on demand, log every session").
-➡️ **Download:** Code → Download ZIP → open in Obsidian, and point your `CLAUDE.md` at it.
+## Tools and notes
 
-## Who these are for
-- Roblox devs using Claude Code (or curious about it)
-- Anyone building a multi-agent workflow with cheap workers and a single expensive reviewer
-- Obsidian users who want an AI-ready knowledge base
+- **[Roblox Claude Workflow Skills](https://github.com/zawarudoovaheaven/roblox-claude-workflow-skills):** Plan, prototype, and test Roblox changes with Claude Code. Try the [daily reward chest example](https://github.com/zawarudoovaheaven/roblox-claude-workflow-skills#use-it) to see how a feature can start in a test place instead of the live game. [Setup and manual install](https://github.com/zawarudoovaheaven/roblox-claude-workflow-skills#download-and-install).
+- **[Roblox Dev Vault](https://github.com/zawarudoovaheaven/roblox-dev-vault):** An Obsidian reference for Luau, Roblox Studio, networking, and game systems. It’s AI-compiled, so double-check details against the official docs.
+- **[Claude Gamedev Vault](https://github.com/zawarudoovaheaven/claude-gamedev-vault):** My notes on VFX, animation, and UI, plus an Obsidian template for keeping project context between Claude Code sessions.
 
-## How honest are they?
-Every workflow is labelled **Tested** (run and checked with evidence at least once), **Used but unverified** or **Idea**. Nothing is presented as proven unless it was run and checked.
+In the workflow guides, I label what I’ve tested, what I’ve used but haven’t verified, and what’s still an idea.
